@@ -11,6 +11,19 @@
 - The cloud platform used is **Heroku**, where the application is deployed.
 - The database used is the **Heroku PostgreSQL** database.
 
+### Data migration
+
+- The old database data is migrated into the new database. The old database data lacks data in some columns of some rows. 
+There has not been any handling of the lacking data yet. If the lack of data were to be handled it would be done in the following way.
+    1. For all users lacking a password for their account, an e-mail would be sent to those users with a link to restore their passwords. Much like the way most websites do when a user wants to change a password.
+    2. For all users lacking an e-mail, if the user has got an ongoing application, the application would automatically be rejected with the motivation of the fact that there is no way to contact the applicant. If the user is a recruiter, the recruiter works at the company and therefore would get a verbal order to fill in all the missing fields.
+    3. If the user is missing a person number, they would receive an e-mail informing them to fill in all fields before their application can be handled.
+    4. Users with an account, but without an application is not handled in any way, i.e it is ok to have an account without sending an application.
+    5. All accounts missing any field, but that have an e-mail address registered, will be notified by e-mail to complete their profile.
+    6. If there is an account without an e-mail registered, the account will be deleted after three months.
+
 ### Implemented functions
 
 - The user signs in using their Username and Password.
+- If any user wants to signup for an account, they need to fill in their personal information. The user will automatically be assigned the role of an applicant. Only the system admin can assign the role of a recruiter to a new user. 
+- 
