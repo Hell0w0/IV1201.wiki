@@ -20,7 +20,7 @@ There has not been any handling of the lacking data yet. If the lack of data wer
     3. If the user is missing a person number, they would receive an e-mail informing them to fill in all fields before their application can be handled.
     4. Users with an account, but without an application is not handled in any way, i.e it is ok to have an account without sending an application.
     5. All accounts missing any field, but that have an e-mail address registered, will be notified by e-mail to complete their profile.
-    6. If there is an account without an e-mail registered, the account will be deleted after three months.
+    6. If there is an account without an e-mail registered, the account will be inactivated after three months.
 
 ### Implemented functions
 
