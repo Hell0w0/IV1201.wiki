@@ -24,6 +24,24 @@ There has not been any handling of the lacking data yet. If the lack of data wer
 
 ### Implemented functions
 
-- The user signs in using their Username and Password.
+**Create account**
 - If any user wants to signup for an account, they need to fill in their personal information. The user will automatically be assigned the role of an applicant. Only the system admin can assign the role of a recruiter to a new user. 
-- 
+- If the user has failed to enter any of the required fields, an error message will be returned.
+
+**Login**
+- The user signs in using their Username and Password.
+- If the username or password field is left empty, an error message will be shown.
+- If the sign-in is successful, the user gets signed in.
+
+**Apply for a position**
+- The applicant gets a list of expertise and can choose one of them, and enter how many years of experience the applicant has in that area. 
+- The user can repeat the previous point until satisfied, entering all areas of expertise the applicant has, together with how many years of experience.
+- When the user is satisfied, the button 'next' is pressed to bring the user to the next step.
+- In this step, the user enters their availability periods. The user can specify more than one period of availability. 
+- When the user is satisfied with their availability periods, they will click next to get to a summary page.
+
+**Submitting the application**
+- The user gets a summary of their application. There the user can choose to submit their application or cancel.
+
+**Listing applications**
+
