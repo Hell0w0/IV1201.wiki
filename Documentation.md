@@ -46,6 +46,6 @@ There has not been any handling of the lacking data yet. If the lack of data wer
 **Listing applications**
 - When a recruiter wants to list applications, they can filter applications on areas of expertise. 
 
-### Functions to be implemented
+### Future functionality to be implemented
 - Filter applications on parameters: Time period the applicant can work and name of the applicant.
 - Show application.
