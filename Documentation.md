@@ -10,6 +10,7 @@
 - The source code for the application is available here on **Github**.
 - The cloud platform used is **Heroku**, where the application is deployed.
 - The database used is the **Heroku PostgreSQL** database.
+- For every release, the application should be tested for the browsers: **Edge, Firefox, Chrome, Safari**.
 
 ### Data migration
 
