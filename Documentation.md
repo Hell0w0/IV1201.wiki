@@ -44,4 +44,8 @@ There has not been any handling of the lacking data yet. If the lack of data wer
 - The user gets a summary of their application. There the user can choose to submit their application or cancel.
 
 **Listing applications**
+- When a recruiter wants to list applications, they can filter applications on areas of expertise. 
 
+### Functions to be implemented
+- Filter applications on parameters: Time period the applicant can work and name of the applicant.
+- Show application.
